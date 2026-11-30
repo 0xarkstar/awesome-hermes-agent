@@ -44,6 +44,7 @@ Hermes Agent is an open-source, self-improving AI agent with persistent memory, 
 - [hermes-agent-docker](https://github.com/xmbshwll/hermes-agent-docker) - Minimal Docker sandbox environment for isolated Hermes Agent instances.
 - [nix-hermes-agent](https://github.com/0xrsydn/nix-hermes-agent) - Nix package and NixOS module for reproducible Hermes Agent installations.
 - [portainer-stack-hermes](https://github.com/ellickjohnson/portainer-stack-hermes) - Docker Compose stack with Portainer management UI and ttyd web terminal.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane that runs Hermes Agent on your own Kubernetes cluster with Helm and records every conversation, tool call, log and cost. `Beta`
 
 ## Skills and Plugins
 
