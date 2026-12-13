@@ -100,6 +100,7 @@ Hermes Agent is an open-source, self-improving AI agent with persistent memory, 
 
 - [Bitdoze Setup Guide](https://www.bitdoze.com/hermes-agent-setup-guide/) - Step-by-step installation and configuration tutorial with screenshots.
 - [DEV Community Review](https://dev.to/george_larson_3cc4a57b08b/hermes-agent-honest-review-1557) - Independent developer review covering real-world usage experience.
+- [Hermes Agent Error Finder](https://factnetize.com/hermes-error-finder/) - Lookup of 51 Hermes Agent error messages with cause and fix.
 - [hermes-wsl-ubuntu](https://github.com/metantonio/hermes-wsl-ubuntu) - Detailed guide for setting up Hermes Agent on Windows Subsystem for Linux.
 - [TrySliq Review](https://trysliq.com/blog/hermes-agent-review) - Practical review focusing on daily workflow integration and productivity.
 
