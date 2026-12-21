@@ -19,7 +19,6 @@ Hermes Agent is an open-source, self-improving AI agent with persistent memory, 
 - [Showcase Projects](#showcase-projects)
 - [Tutorials and Guides](#tutorials-and-guides)
 - [Community](#community)
-- [Related Lists](#related-lists)
 
 ## Official Resources
 
@@ -47,6 +46,7 @@ Hermes Agent is an open-source, self-improving AI agent with persistent memory, 
 
 ## Skills and Plugins
 
+- [Ace Data Cloud Nano Banana Image Skill](https://github.com/AceDataCloud/Skills/tree/main/skills/nano-banana-image) - Agent skill for editing or combining reference images through a metered AI image API (`Beta`).
 - [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) - Over 700 cybersecurity skills mapped to the MITRE ATT&CK framework.
 - [black-forest-labs/skills](https://github.com/black-forest-labs/skills) - Official FLUX image generation skills for agent-driven visual content creation.
 - [chainlink-agent-skills](https://github.com/smartcontractkit/chainlink-agent-skills) - Official Chainlink integration skills for blockchain oracle interactions.
