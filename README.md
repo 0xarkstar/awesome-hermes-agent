@@ -4,6 +4,7 @@
 
 <p align="center"><img src="media/banner.png" alt="Hermes Agent" width="640"></p>
 
+- [tokenomics](https://github.com/z99wE/tokenomics-plugin) - Gamification and token-budget tracking plugin for AI agent CLIs (Hermes, Antigravity, Claude Code): streaks, achievements, cost dashboards.
 Hermes Agent is an open-source, self-improving AI agent with persistent memory, autonomous skill creation, and multiple deployment backends. Get started by exploring deployment options, adding skills, and joining the community.
 
 ## Contents
